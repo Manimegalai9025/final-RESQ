@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "865322842976",
+    "project_id": "resq-blood-donation-33c3e",
+    "storage_bucket": "resq-blood-donation-33c3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865322842976:android:b820474330b38bcb68bc05",
+        "android_client_info": {
+          "package_name": "com.example.RESQ"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRhnXtSX-iZOtHhaIpjBryH9Ou_amAa54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
